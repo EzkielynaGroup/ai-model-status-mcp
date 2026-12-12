@@ -1,7 +1,7 @@
 # AI Model Status MCP
 
 <!-- ezk:badges -->
-[![npm](https://img.shields.io/npm/v/ai-model-status-mcp?color=c2410c)](https://www.npmjs.com/package/ai-model-status-mcp) [![CI](https://github.com/EzkielynaGroup/ai-model-status-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/EzkielynaGroup/ai-model-status-mcp/actions/workflows/test.yml) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.EzkielynaGroup%2Fai--model--status--mcp-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.EzkielynaGroup/ai-model-status-mcp) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![npm](https://img.shields.io/npm/v/ai-model-status-mcp?color=c2410c)](https://www.npmjs.com/package/ai-model-status-mcp) [![CI](https://github.com/EzkielynaGroup/ai-model-status-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/EzkielynaGroup/ai-model-status-mcp/actions/workflows/test.yml) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.EzkielynaGroup%2Fai--model--status--mcp-1f6feb)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.EzkielynaGroup/ai-model-status-mcp) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
 <!-- /ezk:badges -->
 
 An [MCP](https://modelcontextprotocol.io) server that tells your AI assistant **which AI models are up, fast, popular and low-priced right now**, from public status, usage and price data. **No API key, no account, nothing paid**: install it and ask.
